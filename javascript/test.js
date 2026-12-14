@@ -1,1 +1,1 @@
-console.log("JavaScript Test - version 1");
+console.log("JavaScript Test - version 2");
