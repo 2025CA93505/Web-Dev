@@ -1,6 +1,5 @@
-
 public class Test{
-public static void main(String[] args){
-System.out.println("Java Test - version 1");
+public status void main(String[] args){
+System.out.println("Java Test - version 2");
 }
 }
